@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+    --white: hsl(0, 0%, 100%);
+    --light-gray: hsl(212, 45%, 89%);
+    --grayish-blue: hsl(216, 15%, 48%);
+    --dark-blue: hsl(218, 44%, 22%);
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    background-color: var(--light-gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 70px;
+}
+
+.container {
+    background-color: var(--white);
+    max-width: 350px;
+    padding: 25px;
+    text-align: center;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 3px 3px 10px var(--grayish-blue);
+}
+
+.qr-img img {
+    max-width: 100%;
+    margin-bottom: 10px;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 15px;
+    color: var(--grayish-blue);
+}
+
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+} 
+
+/* Media Queries */
+
+
+@media screen and (min-width: 320px) {
+    .container {
+        max-width: 320px;
+        
+    }
+}
+
+
